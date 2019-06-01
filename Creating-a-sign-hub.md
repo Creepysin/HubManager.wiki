@@ -15,6 +15,8 @@ signs:
   messages:
   - Click to be
   - teleported.
+
+  signHubColor: '§b'
 ```
 
 Once all of that is done you can now actually create the sign.
@@ -30,3 +32,5 @@ So it should look like this:
 ```
 
 Now when you right click it you should be teleported to that hub!
+
+If you want to change the colour of the hub name you can change `signHubColor` to any Minecraft colour.
