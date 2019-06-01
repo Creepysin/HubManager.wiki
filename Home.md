@@ -6,4 +6,6 @@ For a list of all the base commands [visit here](https://github.com/australiacra
 
 For a list of all the permissions [visit here](https://github.com/australiacraft/HubManager/wiki/Permissions).
 
+To learn how to add a sign [click here](https://github.com/Creepysin/HubManager/wiki/Creating-a-sign-hub).
+
 
